@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <i class="fa-solid fa-earth-americas"></i>
+            <span>O Boticário</span>
+        </div>
+        <div class="navegacao">
+            <nav class="menu-links">
+                <a href="#inicio">Início</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SEÇÃO INÍCIO (BANNER) -->
+    <section id="inicio" class="banner">
+        <img src="acerola_e_vaii.jpg" alt="Acerola e Vai" class="imagem">
+        <div class="texto">
+            <h1>Acerola e Vai</h1>
+            <p>Venha conhecer a linha completa da nossa novidade do momento.</p>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DEPOIMENTOS -->
+    <section id="sobre" class="container">
+        <h2 class="titulo">Depoimentos</h2>
+        <p class="subtitulo">Depoimento de Amanda:</p>
+        <p class="historia">
+            Olá eu sou a Amanda eu amei o cheiro, a concistência do creme, achei inovador os novos produtos e concerteza irei comprar novamente. 
+        </p>
+        <p class="subtitulo">Depoimento de Luise:</p>
+        <p class="historia">
+            Olá eu sou a Luise, eu amei o trocadilho com o nome (Acelera e vai para Acerola e vai), o creme e a bruma são super refrescantes e o cheiro nem se fala de tão bom e concerteza comprarei novamente.
+        </p>
+    </section>
+
+    <!-- SEÇÃO PRODUTOS -->
+    <section id="produtos" class="container">
+        <h2 class="titulo">Principais Produtos</h2>
+        <p class="subtitulo">Conheça os produtos mais vendidos da linha.</p>
+
+        <div class="lista-produtos">
+            <div class="card-produto">
+                <img src="acerola_e_vai_hidratante.webp" alt="Hidratante" class="foto-1">
+                <p class="legenda">Loção Desodorante Hidratante Corporal</p>
+            </div>
+
+            <div class="card-produto">
+                <img src="acerola_e_vai_body_splash.jpg" alt="Body Splash" class="foto-1">
+                <p class="legenda">Body Splash</p>
+            </div>
+
+            <div class="card-produto">
+                <img src="acerola_e_vai_desodorante.jpg" alt="Desodorante" class="foto-1">
+                <p class="legenda">Desodorante Antitranspirante</p>
+            </div>
+        </div>
+
+        <!-- Botão agora leva o usuário direto para o formulário de contato -->
+        <a href="#contato" class="botao-garantir">Garanta o seu agora</a>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="container">
+        <h2 class="titulo">Fale Conosco</h2>
+        <p class="subtitulo">Preencha seus dados para falar conosco.</p>
+
+        <div class="area-inscricao">
+            <form action="/processar-cadastro" method="post" class="coluna-form">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required minlength="3" maxlength="50">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@dominio.com" required>
+
+                <label for="data_nasc">Data de Nascimento:</label>
+                <input type="date" id="data_nasc" name="data_nascimento" min="1900-01-01" max="2026-12-31" required>
+
+                <div style="margin: 15px 0;">
+                    <input type="checkbox" id="termos" name="termos" required>
+                    <label for="termos">Li e Aceito os Termos</label>
+                </div>
+
+                <button type="submit" class="botao-enviar">Enviar</button>
+                <button type="reset" class="botao-limpar">Limpar Tudo</button>
+            </form>
+
+            <div class="coluna-midia">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d22784.739772103207!2d-50.00724798437498!3d-20.422673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94bd5926ec491473%3A0x41d628a48ed3eb57!2sO%20Botic%C3%A1rio!5e1!3m2!1spt-BR!2sbr!4v1796912898727!5m2!1spt-BR!2sbr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <p>© 2026 O Boticário - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
